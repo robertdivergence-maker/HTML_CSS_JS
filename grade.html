@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Grading Program</title>
+
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                text-align: center;
+                 background-color: #6ad1b2; 
+            }
+
+            input {
+                padding: 3px 9px;
+                margin: 5px;
+                width: 250px;
+            }
+
+            button {
+                padding: 3px 9px;
+                background-color: rgb(121, 74, 155);
+                color: aqua;
+                border: none;
+                border-radius: 3px;
+                
+            }
+            button:hover {
+                background-color: rgb(255, 64, 0);
+                color: rgb(203, 203, 180);
+                transition: 0.3s ease-in-out;
+            }
+
+            #result {
+                font-size: 18px;
+                margin-top: 20px;
+                color: green;
+            }
+        </style>
+
+    </head>
+    <body>
+        <h1>Student Grade Evaluator</h1>
+        <p>Enter your marks to know your grade</p>
+
+        <input type="text" id="studentName" placeholder="Enter your name">
+        <br>
+        <input type="number" id="marks" placeholder="Enter your marks (0-100)">
+        <br>
+        <button onclick="calculateGrade()">Show Grade</button>
+
+        <h3 id="result"></h3>
+        <script src="grade.js"></script>
+    </body>
+    <footer>
+        <p>All rights reserved 2026</p>
+    </footer>
+</html>
